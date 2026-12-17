@@ -1,6 +1,6 @@
 # Possible New Craft Projects — Unreviewed
 
-Discovery scan: **2026-12-16 17:09 UTC**.
+Discovery scan: **2026-12-17 12:56 UTC**.
 
 Automated search for newly created, non-fork, Craft-named repositories with **3+ stars**
 and a relevant description. **These are discovery leads, not recommendations.**
@@ -11,9 +11,8 @@ some projects will be missed. Never run unofficial binaries solely because they 
 
 | Candidate | Stars | Created | Description |
 |---|---:|:---:|---|
-| [storytold/craft-ai-integrations](https://github.com/storytold/craft-ai-integrations) | 201 | 2026-10-11 | AI layer for the Craft apps: connections, keys, providers, client, egui widgets (first draft) |
+| [storytold/craft-ai-integrations](https://github.com/storytold/craft-ai-integrations) | 202 | 2026-10-11 | AI layer for the Craft apps: connections, keys, providers, client, egui widgets (first draft) |
 | [storytold/craft-i18n](https://github.com/storytold/craft-i18n) | 65 | 2026-10-16 | Shared translations for the storytold Crafting Apps: TSV catalogs and the CI that checks them |
-| [storytold/craft-launcher-assets](https://github.com/storytold/craft-launcher-assets) | 62 | 2026-10-12 | Pictures ArtCraft Launcher downloads at run time (details-page screenshots) |
 | [overprivileged/craft-watch](https://github.com/overprivileged/craft-watch) | 49 | 2026-10-23 | Public GitHub activity of the ArtCraft apps. Signals, not a guarantee. |
 | [storytold/craft-wiki](https://github.com/storytold/craft-wiki) | 43 | 2026-11-06 | Documentation wiki for ArtCraft and the Craft Apps. |
 | [YalKouassi/craft-unofficial-launcher](https://github.com/YalKouassi/craft-unofficial-launcher) | 11 | 2026-10-30 | Install and update unofficial Craft-style apps that describe themselves with craft-app.json (independent fork of ArtCraft Launcher, not affiliated) |
@@ -24,4 +23,4 @@ some projects will be missed. Never run unofficial binaries solely because they 
 | [jonasbove/craftcloud](https://github.com/jonasbove/craftcloud) | 3 | 2026-11-14 | A self-hosted cloud for the Craft apps: OxiCloud in a Docker image, a Rust/egui web frontend, and a desktop sync client and command line for Linux, Windows and macOS. |
 | [Roccobot/CraftLook](https://github.com/Roccobot/CraftLook) | 3 | 2026-11-21 | Finder thumbnails and Space-bar previews for ArtCraft projects and PSD files on macOS. |
 
-*Search returned 100 repositories; 12 matched the descriptive filter.*
+*Search returned 100 repositories; 11 matched the descriptive filter.*
