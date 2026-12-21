@@ -1,6 +1,6 @@
 # Possible New Craft Projects — Unreviewed
 
-Discovery scan: **2026-12-20 12:06 UTC**.
+Discovery scan: **2026-12-21 15:05 UTC**.
 
 Automated search for newly created, non-fork, Craft-named repositories with **3+ stars**
 and a relevant description. **These are discovery leads, not recommendations.**
@@ -16,9 +16,10 @@ some projects will be missed. Never run unofficial binaries solely because they 
 | [storytold/craft-wiki](https://github.com/storytold/craft-wiki) | 46 | 2026-11-06 | Documentation wiki for ArtCraft and the Craft Apps. |
 | [AndrianLeah/craft-mcp-hub](https://github.com/AndrianLeah/craft-mcp-hub) | 25 | 2026-11-16 | Unofficial MCP hub for the ArtCraft app suite: one shared, windowless MCP server per app, for every AI client session. |
 | [BinziiBinzet/bettericon-craft-apps](https://github.com/BinziiBinzet/bettericon-craft-apps) | 5 | 2026-11-15 | Icon replacer for Artcraft apps. |
+| [tclime-sketch/SiteCraft](https://github.com/tclime-sketch/SiteCraft) | 5 | 2026-12-06 | SiteCraft - simple drag-and-drop website builder with ArtCraft-inspired engraved bear icon. Drag-and-drop widgets, preview, export static sites. Includes 5 surprises, 5 layouts, Habitation Run at €300k. |
 | [dcore-labs/LoreCraft](https://github.com/dcore-labs/LoreCraft) | 4 | 2026-12-14 | A lightweight, native Rust narrative workshop for game devs. Zero bloat, local-first, built to kill blank page anxiety. Inspired by ArtCraft. |
 | [sudo-mk-sandwich/craft-catalina](https://github.com/sudo-mk-sandwich/craft-catalina) | 4 | 2026-11-13 | Build the ArtCraft / Craft apps (PhotoCraft, SoundCraft, DeckCraft and more) on macOS 10.15 Catalina, Intel. Unofficial, with a small GUI. |
-| [tclime-sketch/SiteCraft](https://github.com/tclime-sketch/SiteCraft) | 4 | 2026-12-06 | SiteCraft - simple drag-and-drop website builder with ArtCraft-inspired engraved bear icon. Drag-and-drop widgets, preview, export static sites. Includes 5 surprises, 5 layouts, Habitation Run at €300k. |
-| [jonasbove/craftcloud](https://github.com/jonasbove/craftcloud) | 3 | 2026-11-14 | A self-hosted cloud for the Craft apps: OxiCloud in a Docker image, a Rust/egui web frontend, and a desktop sync client and command line for Linux, Windows and macOS. |
+| [fjord-craft/lightroom-classic-setup-guide](https://github.com/fjord-craft/lightroom-classic-setup-guide) | 3 | 2026-12-21 | Lightroom Classic setup guide, configuration reference, and Windows 10/11 compatibility notes. |
+| [storytold/craft-font-index](https://github.com/storytold/craft-font-index) | 3 | 2026-10-21 | Web font collections available in the Craft Apps Suite: currently Craft Fonts and Google Fonts including Noto. |
 
-*Search returned 100 repositories; 9 matched the descriptive filter.*
+*Search returned 100 repositories; 10 matched the descriptive filter.*
